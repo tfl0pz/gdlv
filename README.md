@@ -2,6 +2,12 @@
 
 Gdlv is a graphical frontend to [Delve](https://github.com/go-delve/delve) for Linux, Windows and macOS.
 
+## Fork changes
+
+* Added **Acme theme** (Plan 9 Acme color palette)
+* Added **JetBrains Light theme** (IntelliJ Light / New UI Light color palette)
+* Reduced code listing tab expansion width from 8 spaces to 4 spaces
+
 [Demo video here](https://aarzilli.github.io/gdlv/doc/screencast.webm).
 
 ![Screenshot](https://raw.githubusercontent.com/aarzilli/gdlv/master/doc/screen.png)

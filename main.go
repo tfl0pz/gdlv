@@ -82,6 +82,14 @@ func setupStyle() {
 		style := makeBoringStyle()
 		style.Scale(conf.Scaling)
 		wnd.SetStyle(style)
+	case acmeTheme:
+		style := makeAcmeStyle()
+		style.Scale(conf.Scaling)
+		wnd.SetStyle(style)
+	case jetbrainsLightTheme:
+		style := makeJetBrainsLightStyle()
+		style.Scale(conf.Scaling)
+		wnd.SetStyle(style)
 	}
 
 	fontInit.Do(func() {
@@ -579,7 +587,8 @@ func expandTabsEx(in string, colno int) (string, int) {
 	for i, c := range in {
 		switch c {
 		case '\t':
-			d := (((count/8)+1)*8 - count)
+			const tabWidth = 4
+			d := (((count / tabWidth) + 1) * tabWidth) - count
 			for i := 0; i < d; i++ {
 				colno--
 				buf.WriteRune(' ')

@@ -12,13 +12,15 @@ import (
 )
 
 const (
-	darkTheme   = "Dark theme"
-	whiteTheme  = "White theme"
-	redTheme    = "Red theme"
-	boringTheme = "Pastel theme"
+	darkTheme           = "Dark theme"
+	whiteTheme          = "White theme"
+	redTheme            = "Red theme"
+	boringTheme         = "Pastel theme"
+	acmeTheme           = "Acme theme"
+	jetbrainsLightTheme = "JetBrains Light theme"
 )
 
-var themes = []string{darkTheme, whiteTheme, redTheme, boringTheme}
+var themes = []string{darkTheme, whiteTheme, redTheme, boringTheme, acmeTheme, jetbrainsLightTheme}
 
 type Configuration struct {
 	Scaling              float64
